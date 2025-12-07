@@ -1,0 +1,23 @@
+Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
+
+
+1. Apa tujuan utama adanya interface dalam pemrograman berorientasi objek, dan bagaimana interface membantu menciptakan kontrak perilaku?
+
+2. Mengapa interface dapat memiliki banyak implementasi, dan apa makna konseptual dari kemampuan tersebut dalam desain sistem?
+
+3. Apa perbedaan mendasar antara extends dan implements dalam konteks interface, jika dilihat secara konsep tanpa melihat contoh kode?
+
+4. Apa alasan diperkenalkannya default method dalam interface, dan bagaimana fitur ini memengaruhi keberlangsungan (compatibility) suatu sistem yang sudah berjalan?
+
+5. Bagaimana konsep multiple interface memperluas fleksibilitas desain tanpa menimbulkan masalah kompleksitas yang biasa muncul pada multiple inheritance?
+
+Jawaban:
+1. Tujuan utamanya adalah standarisasi. Interface memastikan bahwa setiap objek yang mengimplementasikannya pasti memiliki kemampuan tertentu, sehingga memudahkan interaksi antar objek yang berbeda tipe.
+
+2. Hal ini mendukung prinsip Decoupling (pemisahan ketergantungan). Sistem dapat mengganti implementasi di belakang layar (misalnya mengganti metode pembayaran dari Bank A ke Bank B) tanpa perlu mengubah kode program utama, selama interface yang digunakan tetap sama.
+
+3. Extends menunjukkan hubungan pewarisan sifat dan identitas ("adalah jenis dari"). Sedangkan Implements menunjukkan pemenuhan kontrak kemampuan ("mampu melakukan"), tanpa mewarisi atribut dari induk.
+
+4. Fitur ini diperkenalkan untuk menjaga kompatibilitas ke belakang (Backward Compatibility). Pengembang dapat menambahkan fitur baru ke dalam interface tanpa menyebabkan kerusakan (error) pada kelas-kelas lama yang sudah mengimplementasikan interface tersebut.
+
+5. Karena interface tidak mewarisi variabel atau state, maka tidak akan timbul konflik ambiguitas data (Diamond Problem) seperti yang sering terjadi pada pewarisan ganda (multiple inheritance) antar kelas. Hal ini menjadikan desain sistem tetap fleksibel namun aman.
